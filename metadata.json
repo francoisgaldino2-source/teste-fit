@@ -1,0 +1,7 @@
+{
+  "name": "NutriFlow AI",
+  "description": "Um assistente pessoal de emagrecimento com IA que analisa refeições, ajusta treinos e monitora sua saúde.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
